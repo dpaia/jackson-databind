@@ -7,7 +7,9 @@
   "instance_id": "fasterxml__jackson-databind-3621",
   "base_commit": "7690a33de90f0c24f21fdac071f7cc0c5a94b825",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "src:com.fasterxml.jackson.databind.deser.dos.DeepArrayWrappingForDeser3590Test"
+    ],
     "pass_to_pass": []
   },
   "environment": {
