@@ -7,7 +7,9 @@
   "instance_id": "fasterxml__jackson-databind-3716",
   "base_commit": "0020fcbe578f40810f8e6dea1c89ad48f5e70c15",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "src:com.fasterxml.jackson.databind.jsontype.TestPolymorphicDeduction"
+    ],
     "pass_to_pass": []
   },
   "environment": {
