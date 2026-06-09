@@ -7,7 +7,9 @@
   "instance_id": "fasterxml__jackson-databind-3625",
   "base_commit": "bfa257c5eeff27ce82c0a42133bb1637586f0737",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "src:com.fasterxml.jackson.databind.convert.CoerceIntToFloatTest"
+    ],
     "pass_to_pass": []
   },
   "environment": {
