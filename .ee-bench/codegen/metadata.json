@@ -7,7 +7,9 @@
   "instance_id": "fasterxml__jackson-databind-4360",
   "base_commit": "23551ecf0240486c87af36b00a41f8eebf51ecfd",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "src:com.fasterxml.jackson.databind.deser.enums.EnumWithNullToString4355Test"
+    ],
     "pass_to_pass": []
   },
   "environment": {
