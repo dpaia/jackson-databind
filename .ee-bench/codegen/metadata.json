@@ -7,7 +7,9 @@
   "instance_id": "fasterxml__jackson-databind-4469",
   "base_commit": "7c9e7c1e2acd9c55926b9d2592fc65234d9c3ff7",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "src:com.fasterxml.jackson.databind.deser.filter.SkipNulls4441Test"
+    ],
     "pass_to_pass": []
   },
   "environment": {
