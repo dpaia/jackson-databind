@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "benchmark_type": "codegen",
+  "language": "java",
+  "build_system": "maven",
+  "jvm_version": "8",
+  "instance_id": "fasterxml__jackson-databind-4615",
+  "base_commit": "475ebbfc89dbb6459af04f3cca7e133f7c9749e8",
+  "expected": {
+    "fail_to_pass": [],
+    "pass_to_pass": []
+  },
+  "environment": {
+    "project_root": "/evaluation-project",
+    "is_maven": true
+  }
+}
